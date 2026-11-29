@@ -1,0 +1,26 @@
+{
+  "displayName": "最初のマップ",
+  "tilesetId": 1,
+  "width": 17,
+  "height": 13,
+  "data": [],
+  "events": [
+    null,
+    {
+      "id": 1,
+      "name": "村人",
+      "x": 5,
+      "y": 5,
+      "pages": [
+        {
+          "conditions": {},
+          "list": [
+            {"code": 101, "indent": 0, "parameters": [""]},
+            {"code": 401, "indent": 0, "parameters": ["こんにちは、旅人！"]},
+            {"code": 401, "indent": 0, "parameters": ["ここは静かな村です。"]}
+          ]
+        }
+      ]
+    }
+  ]
+}

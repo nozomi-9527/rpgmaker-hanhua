@@ -1,0 +1,10 @@
+<!>ID<#>3
+<!>NAME<#>Skill Types
+魔法<#>魔法
+<!>ID<#>5
+<!>NAME<#>Equip Types
+武器<#>武器
+防具<#>防具
+<!>ID<#>8
+<!>NAME<#>Game Title
+テストゲーム<#>测试游戏

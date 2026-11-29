@@ -1,0 +1,19 @@
+[
+  null,
+  {
+    "id": 1,
+    "name": "盆栽",
+    "description": "小さな観葉植物。",
+    "price": 100,
+    "etypeId": 1,
+    "iconIndex": 64
+  },
+  {
+    "id": 2,
+    "name": "水",
+    "description": "飲み物です。",
+    "price": 20,
+    "etypeId": 1,
+    "iconIndex": 17
+  }
+]

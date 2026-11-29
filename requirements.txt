@@ -1,0 +1,16 @@
+# 运行本工具（图形界面 / 命令行）所需依赖
+# 仅在源码模式运行需要；使用打包好的 exe 可跳过本节
+
+# 界面主题与系统集成
+ttkbootstrap>=2.2
+darkdetect>=0.8
+pywinstyles>=1.6; sys_platform == "win32"
+
+# 拖拽支持
+tkinterdnd2>=0.4
+
+# 调用 AI 翻译接口
+openai>=1.0
+
+# 简繁转换
+opencc-python-reimplemented>=0.1.7

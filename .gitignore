@@ -1,0 +1,47 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+# ===== 运行时产物（含隐私，切勿提交）=====
+# 历史记录：包含真实游戏路径
+.history.json
+# 界面状态与翻译配置
+.ui_state.json
+.translate_config.json
+# 翻译缓存
+translation_cache.json
+# 运行日志
+logs/
+
+# ===== 打包产物 =====
+# dist/ 是发布产物，如需提交请手动 git add -f
+*.spec.bak
+# rvpacker 原始压缩包（用 Releases 里的 exe 即可）
+*.7z
+*.tar.xz
+
+# ===== 测试数据 =====
+# testdata/luna 存放真实游戏翻译数据，有版权风险
+testdata/luna/
+testdata/*.json
+testdata/*_report.txt
+# 测试工程只保留输入（www/ 与 translated/），忽略生成的输出目录
+testdata/mv/game_zh/
+testdata/mv/out*/
+testdata/mv/serde_out/
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

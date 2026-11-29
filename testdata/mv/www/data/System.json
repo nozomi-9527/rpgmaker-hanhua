@@ -1,0 +1,9 @@
+{
+  "gameTitle": "テストゲーム",
+  "versionId": 1,
+  "locale": "ja-JP",
+  "equipTypes": ["", "武器", "防具"],
+  "skillTypes": ["", "魔法"],
+  "variables": ["", "カウンター"],
+  "switches": ["", "フラグ"]
+}
